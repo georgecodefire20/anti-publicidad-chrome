@@ -81,7 +81,7 @@ Pulsa el icono de la pieza de rompecabezas 🧩 junto a la barra de direcciones 
 
 ---
 
-## 🖱️ Cómo se usa
+## 👆 Cómo se usa
 
 No tienes que hacer nada: la extensión trabaja sola en cuanto la instalas. Si quieres ajustar algo, pulsa su icono.
 
