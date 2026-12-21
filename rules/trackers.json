@@ -1,0 +1,113 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "requestDomains": [
+        "2o7.net",
+        "addthis.com",
+        "adsymptotic.com",
+        "agkn.com",
+        "analytics.google.com",
+        "analytics.tiktok.com",
+        "bat.bing.com",
+        "bluekai.com",
+        "chartbeat.com",
+        "chartbeat.net",
+        "clarity.ms",
+        "crazyegg.com",
+        "crwdcntrl.net",
+        "ct.pinterest.com",
+        "everesttech.net",
+        "exelator.com",
+        "eyeota.net",
+        "fullstory.com",
+        "google-analytics.com",
+        "googletagmanager.com",
+        "histats.com",
+        "hotjar.com",
+        "hotjar.io",
+        "inspectlet.com",
+        "krxd.net",
+        "luckyorange.com",
+        "mc.yandex.ru",
+        "mouseflow.com",
+        "mxpnl.com",
+        "omtrdc.net",
+        "px.ads.linkedin.com",
+        "quantcount.com",
+        "quantserve.com",
+        "rlcdn.com",
+        "scorecardresearch.com",
+        "sharethis.com",
+        "smartlook.com",
+        "statcounter.com",
+        "tapad.com",
+        "yandex-metrica.ru"
+      ],
+      "excludedResourceTypes": [
+        "main_frame"
+      ],
+      "domainType": "thirdParty"
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||facebook.com/tr/",
+      "domainType": "thirdParty",
+      "excludedResourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||facebook.com/tr?",
+      "domainType": "thirdParty",
+      "excludedResourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||connect.facebook.net^*/fbevents.js",
+      "domainType": "thirdParty",
+      "excludedResourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||connect.facebook.net/signals/",
+      "domainType": "thirdParty",
+      "excludedResourceTypes": [
+        "main_frame"
+      ]
+    }
+  }
+]

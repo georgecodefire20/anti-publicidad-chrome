@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Anti Publicidad</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="../icons/icon48.png" alt="" width="32" height="32">
+    <h1>Anti Publicidad</h1>
+    <label class="switch" title="Activar / desactivar todo">
+      <input type="checkbox" id="enabled">
+      <span class="slider"></span>
+    </label>
+  </header>
+
+  <section class="site">
+    <div id="site-host" class="host">—</div>
+    <div class="stats">
+      <div><strong id="stat-blocked">0</strong><span>solicitudes bloqueadas</span></div>
+      <div><strong id="stat-hidden">0</strong><span>anuncios ocultados</span></div>
+    </div>
+    <button id="toggle-site" class="btn">Desactivar en este sitio</button>
+  </section>
+
+  <section class="options">
+    <label><input type="checkbox" data-key="blockTrackers"> Bloquear rastreadores</label>
+    <label><input type="checkbox" data-key="blockAdShorteners"> Bloquear acortadores con publicidad</label>
+    <label><input type="checkbox" data-key="interceptPlainShorteners"> Revisar acortadores comunes (bit.ly, tinyurl…)</label>
+    <label><input type="checkbox" data-key="cleanLinks"> Limpiar enlaces de rastreo</label>
+    <label><input type="checkbox" data-key="blockPopups"> Cerrar ventanas emergentes de anuncios</label>
+  </section>
+
+  <footer>
+    <span id="hint" hidden>Recarga la página para aplicar los cambios.</span>
+    <button id="reload" class="btn secondary" hidden>Recargar página</button>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>

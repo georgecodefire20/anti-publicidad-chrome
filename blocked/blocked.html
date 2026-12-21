@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Enlace acortado bloqueado</title>
+  <link rel="icon" href="../icons/icon32.png">
+  <link rel="stylesheet" href="blocked.css">
+</head>
+<body>
+  <main>
+    <img src="../icons/icon128.png" alt="" width="72" height="72">
+    <h1 id="title">Acortador con publicidad bloqueado</h1>
+    <p id="desc">Este enlace pasa por un acortador que muestra anuncios, ventanas emergentes o
+      temporizadores antes de llevarte a la página real.</p>
+
+    <div class="box">
+      <div class="label">Enlace original</div>
+      <div id="original" class="url">—</div>
+    </div>
+
+    <div class="box" id="dest-box">
+      <div class="label">Destino real</div>
+      <div id="dest" class="url muted">Buscando el destino…</div>
+    </div>
+
+    <div class="actions">
+      <button id="go-dest" class="btn primary" hidden>Ir directo al destino</button>
+      <button id="go-back" class="btn">Volver</button>
+      <button id="go-anyway" class="btn link">Abrir el acortador de todos modos</button>
+    </div>
+  </main>
+  <script src="../lists.js"></script>
+  <script src="blocked.js"></script>
+</body>
+</html>
