@@ -10,7 +10,3 @@ Desktop.ini
 node_modules/
 .vscode/
 .idea/
-
-# Claude Code
-.claude/
-CLAUDE.md
